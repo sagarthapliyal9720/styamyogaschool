@@ -1,0 +1,81 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <a class="brand footer-brand" href="{{root}}index.html"><span class="brand-mark">ॐ</span><span class="brand-text">Satyam<small>Yoga School · Rishikesh</small></span></a>
+        <p class="mt-3">Traditional yoga, taught by the Ganga in the yoga capital of the world. Learn slowly, practise honestly, return home changed.</p>
+        <div class="social">
+          <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6>School</h6>
+        <ul class="list-unstyled">
+          <li><a href="{{root}}pages/about-us.html">About Us</a></li>
+          <li><a href="{{root}}pages/our-teachers.html">Our Teachers</a></li>
+          <li><a href="{{root}}pages/our-curriculum.html">Our Curriculum</a></li>
+          <li><a href="{{root}}pages/contact-us.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h6>Programs</h6>
+        <ul class="list-unstyled">
+          <li><a href="{{root}}pages/100-hour-course.html">100 Hours Course</a></li>
+          <li><a href="{{root}}pages/200-hour-course.html">200 Hours Course</a></li>
+          <li><a href="{{root}}pages/300-hour-course.html">300 Hours Course</a></li>
+          <li><a href="{{root}}pages/3-day-yoga-retreat.html">Yoga Retreats</a></li>
+          <li><a href="{{root}}pages/7-day-short-course.html">Short Courses</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-3">
+        <h6>Visit us</h6>
+        <ul class="list-unstyled contact-list">
+          <li><i class="bi bi-geo-alt"></i> Tapovan, Laxman Jhula Road,<br>Rishikesh, Uttarakhand 249302</li>
+          <li><i class="bi bi-telephone"></i> <a href="tel:+919720544184">+91 97205 44184</a></li>
+          <li><i class="bi bi-envelope"></i> <a href="mailto:sagar@gmail.com">sagar@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© <span id="year"></span> Satyam Yoga School. All rights reserved.</div>
+  </div>
+</footer>
+
+<!-- Floating buttons (fixed on every page) -->
+<div class="float-actions">
+  <button class="float-enroll" data-bs-toggle="modal" data-bs-target="#enrollModal">Enroll Now</button>
+  <a class="float-wa" href="https://wa.me/919720544184?text=Namaste%2C%20I%20want%20to%20know%20more%20about%20Satyam%20Yoga%20School." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="bi bi-whatsapp"></i></a>
+</div>
+
+<!-- Enroll popup -->
+<div class="modal fade" id="enrollModal" tabindex="-1" aria-labelledby="enrollTitle" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <h5 class="modal-title" id="enrollTitle">Reserve your place</h5>
+          <p class="mb-0 small text-muted">Share your details and we will reply within a day.</p>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <form id="enrollForm" class="modal-body" novalidate>
+        <div class="mb-3"><label class="form-label" for="enName">Full name</label><input class="form-control" id="enName" required></div>
+        <div class="row g-3 mb-3">
+          <div class="col-sm-6"><label class="form-label" for="enPhone">Phone / WhatsApp</label><input class="form-control" id="enPhone" type="tel" required></div>
+          <div class="col-sm-6"><label class="form-label" for="enEmail">Email</label><input class="form-control" id="enEmail" type="email" required></div>
+        </div>
+        <div class="mb-3"><label class="form-label" for="enProgram">Program</label>
+          <select class="form-select" id="enProgram" required>
+            <option value="">Choose a program</option>
+            <option>100 Hours Course</option><option>200 Hours Course</option><option>300 Hours Course</option>
+            <option>3 Days Yoga Retreat</option><option>5 Days Yoga Retreat</option><option>7 Days Yoga Retreat</option>
+            <option>7 Days Short Course</option><option>Drop-in Course</option>
+          </select></div>
+        <div class="mb-3"><label class="form-label" for="enMsg">Message (optional)</label><textarea class="form-control" id="enMsg" rows="2"></textarea></div>
+        <button class="btn btn-gold w-100" type="submit">Send on WhatsApp</button>
+        <div class="form-note" id="enNote" hidden>Please fill in your name, phone, email and program.</div>
+      </form>
+    </div>
+  </div>
+</div>
