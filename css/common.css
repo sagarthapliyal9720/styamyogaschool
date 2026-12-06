@@ -29,9 +29,9 @@ a{color:inherit}
 .dropdown-menu{border:0;border-radius:12px;padding:.5rem;box-shadow:0 12px 30px rgba(0,0,0,.15)}
 .dropdown-item{border-radius:8px;padding:.55rem 1rem;font-weight:500}
 .dropdown-item:hover,.dropdown-item.active{background:var(--mist);color:var(--pine)}
-.navbar-toggler{border:0;padding:.4rem;display:flex;flex-direction:column;gap:5px}
+.navbar-toggler{border:0;padding:.5rem;line-height:1}
 .navbar-toggler:focus{box-shadow:none}
-.navbar-toggler .bar{width:26px;height:2px;background:#fff;display:block}
+.navbar-toggler .burger{display:block;width:26px;height:18px;background:linear-gradient(#fff,#fff) 0 0/100% 2px no-repeat,linear-gradient(#fff,#fff) 0 50%/100% 2px no-repeat,linear-gradient(#fff,#fff) 0 100%/100% 2px no-repeat}
 @media (min-width:992px){
   .navbar .dropdown:hover>.dropdown-menu{display:block;margin-top:0}
 }
@@ -62,7 +62,7 @@ a{color:inherit}
 .float-wa{width:58px;height:58px;border-radius:50%;background:#25d366;color:#fff;font-size:1.9rem;display:grid;place-items:center;text-decoration:none;box-shadow:0 8px 22px rgba(0,0,0,.28)}
 .float-wa:hover{color:#fff;transform:scale(1.06)}
 @media (max-width:575.98px){
-  .float-actions{flex-direction:row-reverse;align-items:center;right:12px;bottom:12px}
+  .float-actions{flex-direction:column!important;align-items:flex-end!important;right:12px;bottom:12px;gap:10px}
   .float-enroll{padding:.6rem 1.1rem;font-size:.9rem}
   .float-wa{width:50px;height:50px;font-size:1.6rem}
 }
